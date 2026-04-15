@@ -1,0 +1,173 @@
+.flex-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* text-align: center; */
+}
+.main-container{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    text-align: center;
+    position: relative;
+    font-size: 25px;
+    font-family: Playfair Display;
+    /* background-color: whitesmoke; */
+    
+}
+
+nav li{
+    margin-left: 150px;
+    /* gap: 10px; */
+    text-align: center;
+        list-style: none;
+        font-weight: 500;
+        color: black;
+        margin-top: 29px;
+        align-items: center;
+
+}
+.text{
+    font-size: 25px;
+    font-weight: 500;
+    margin-top: 50px;
+    font-family: Dancing Script;
+    text-align: center;
+}
+h1{
+    
+    font-family:Lobster;
+}
+
+.btn1{
+    background-color:cornflowerblue ;
+    border-color: cornflowerblue;
+    font-size: 20px;
+    margin-left: 80px;
+    height: 30px;
+    margin-top: 30px;
+    color: white;
+     border-radius: 4px;
+    
+
+}
+.img2{
+    width: 50px;
+    
+}
+.logo-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+}
+.text2{
+    text-align: center;
+    font-size: 25px;
+    font-family: Special Elite;
+}
+.text3{
+    text-align: center;
+    font-size: 18px;
+    font-family: Playfair Display;
+}
+.flex-box{
+    width: 300px;
+    height: 350px;
+    border: 2px solid rgb(252, 240, 240);
+    display: flex;
+    flex-direction: column;
+    /* margin-left: 50px; */
+    padding: 0 20px;
+    border-radius: 9px;
+}
+.img3{
+    width: 50px;
+    height: 50px;
+}
+.text4{
+    margin-top: 50px;
+    font-size: 20px;
+}
+.text4 p{
+    margin-top: 40px;
+    font-size: 16px;
+    gap: 10px;
+    /* text-align: center; */
+}
+.main-flex{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: center;
+    
+}
+.text5{
+    margin-top: -5px;
+     font-size: 20px;
+}
+.text5 p{
+    margin-top: 14px;
+    font-size: 16px;
+    gap: 10px;
+    /* text-align: center; */
+}
+.text6{
+    margin-top: -5px;
+     font-size: 18px;
+}
+.text6 p{
+    margin-top: 18px;
+    font-size: 16px;
+    gap: 10px;
+    /* text-align: center; */
+}
+.main-poaster{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-items: center;
+}
+.text7{
+    margin-right: 100px;
+    font-size: 18px;
+    font-family: Playfair Display;
+}
+.text7 p{
+    /* margin-right: 100px; */
+    font-size: 14px;
+    font-family: Playfair Display;
+}
+@media screen and (max-width: 667px){
+   
+    .main-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav li {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    .main-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+    .flex-box {
+        width: 100%;
+        max-width: 300px;
+    }
+    .flex-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .logo-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main-poaster {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+}
